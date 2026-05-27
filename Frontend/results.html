@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Tora Safe | Election Results</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:linear-gradient(
+135deg,
+#0f172a,
+#1e293b
+);
+color:white;
+min-height:100vh;
+overflow-x:hidden;
+}
+
+header{
+padding:20px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:rgba(255,255,255,.05);
+backdrop-filter:blur(10px);
+position:sticky;
+top:0;
+z-index:999;
+}
+
+.logo{
+font-size:30px;
+font-weight:700;
+color:#00e5ff;
+}
+
+.logo span{
+color:white;
+}
+
+nav a{
+margin-left:20px;
+text-decoration:none;
+color:white;
+transition:.3s;
+}
+
+nav a:hover{
+color:#00e5ff;
+}
+
+.hero{
+text-align:center;
+padding:60px 8%;
+animation:fadeIn 1s;
+}
+
+.hero h1{
+font-size:50px;
+}
+
+.hero span{
+color:#00e5ff;
+}
+
+.hero p{
+margin-top:15px;
+color:#cbd5e1;
+}
+
+.stats{
+padding:20px 8%;
+display:grid;
+grid-template-columns:
+repeat(auto-fit,minmax(220px,1fr));
+gap:25px;
+}
+
+.card{
+background:#1e293b;
+padding:30px;
+border-radius:20px;
+text-align:center;
+transition:.5s;
+animation:floatCard 4s infinite;
+}
+
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 0 30px rgba(0,229,255,.4);
+}
+
+.card h2{
+color:#00e5ff;
+margin-bottom:10px;
+}
+
+.winner{
+margin:40px 8%;
+background:#1e293b;
+padding:35px;
+border-radius:25px;
+text-align:center;
+animation:fadeIn 1.2s;
+box-shadow:0 0 35px rgba(0,229,255,.2);
+}
+
+.winner h2{
+color:#00e5ff;
+margin-bottom:15px;
+}
+
+.results{
+padding:20px 8%;
+display:grid;
+grid-template-columns:
+repeat(auto-fit,minmax(300px,1fr));
+gap:30px;
+}
+
+.result-card{
+background:#1e293b;
+padding:25px;
+border-radius:20px;
+transition:.4s;
+}
+
+.result-card:hover{
+transform:translateY(-10px);
+box-shadow:0 0 30px rgba(0,229,255,.3);
+}
+
+.bar{
+height:12px;
+background:#334155;
+border-radius:30px;
+overflow:hidden;
+margin-top:15px;
+}
+
+.fill{
+height:100%;
+width:70%;
+background:#00e5ff;
+animation:grow 2s;
+}
+
+.fill2{
+width:55%;
+height:100%;
+background:#00e5ff;
+animation:grow 2s;
+}
+
+.fill3{
+width:40%;
+height:100%;
+background:#00e5ff;
+animation:grow 2s;
+}
+
+.tools{
+padding:50px 8%;
+text-align:center;
+}
+
+button{
+padding:14px 30px;
+border:none;
+margin:10px;
+border-radius:30px;
+background:#00e5ff;
+font-weight:bold;
+cursor:pointer;
+transition:.4s;
+}
+
+button:hover{
+transform:translateY(-5px);
+box-shadow:0 0 25px #00e5ff;
+}
+
+.logs{
+margin:20px 8%;
+background:#1e293b;
+padding:25px;
+border-radius:20px;
+}
+
+.logs p{
+padding:15px;
+border-bottom:1px solid rgba(255,255,255,.08);
+color:#cbd5e1;
+}
+
+footer{
+padding:30px;
+text-align:center;
+color:#94a3b8;
+}
+
+@keyframes grow{
+from{width:0}
+}
+
+@keyframes fadeIn{
+from{
+opacity:0;
+transform:translateY(50px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+@keyframes floatCard{
+50%{
+transform:translateY(-10px);
+}
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+Tora<span>Safe</span>
+</div>
+
+<nav>
+<a href="admin.html">Dashboard</a>
+<a href="manage_votes.html">Votes</a>
+<a href="create_election.html">Election</a>
+</nav>
+
+</header>
+
+
+<section class="hero">
+
+<h1>Election <span>Results</span></h1>
+
+<p>
+Monitor and analyze voting performance
+</p>
+
+</section>
+
+
+<section class="stats">
+
+<div class="card">
+<h2>2,450</h2>
+<p>Total Votes</p>
+</div>
+
+<div class="card">
+<h2>3,000</h2>
+<p>Registered Voters</p>
+</div>
+
+<div class="card">
+<h2>81%</h2>
+<p>Participation</p>
+</div>
+
+<div class="card">
+<h2>Live</h2>
+<p>Election Status</p>
+</div>
+
+</section>
+
+
+<div class="winner">
+
+<h2>Leading Candidate</h2>
+
+<h1>Candidate 1 👑</h1>
+
+<p>1,720 votes</p>
+
+</div>
+
+
+<section class="results">
+
+<div class="result-card">
+
+<h3>Candidate 1</h3>
+<p>70%</p>
+
+<div class="bar">
+<div class="fill"></div>
+</div>
+
+</div>
+
+<div class="result-card">
+
+<h3>Candidate 2</h3>
+<p>55%</p>
+
+<div class="bar">
+<div class="fill2"></div>
+</div>
+
+</div>
+
+<div class="result-card">
+
+<h3>Candidate 3</h3>
+<p>40%</p>
+
+<div class="bar">
+<div class="fill3"></div>
+</div>
+
+</div>
+
+</section>
+
+
+<section class="tools">
+
+<button>Export PDF</button>
+
+<button>Print Report</button>
+
+<button>Refresh Results</button>
+
+</section>
+
+
+<div class="logs">
+
+<h2 style="margin-bottom:20px;color:#00e5ff">
+Activity Log
+</h2>
+
+<p>Election results updated</p>
+
+<p>New vote recorded</p>
+
+<p>Candidate ranking recalculated</p>
+
+<p>Report exported</p>
+
+</div>
+
+<footer>
+
+© 2026 Tora Safe Result Center
+
+</footer>
+
+</body>
+</html>

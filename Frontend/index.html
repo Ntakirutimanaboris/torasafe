@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tora Safe | Secure Voting System</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#0f172a;
+color:white;
+overflow-x:hidden;
+}
+
+header{
+padding:20px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:rgba(255,255,255,.05);
+backdrop-filter:blur(10px);
+position:fixed;
+width:100%;
+z-index:1000;
+}
+
+.logo{
+font-size:30px;
+font-weight:700;
+color:#00e5ff;
+}
+
+.logo span{
+color:#fff;
+}
+
+nav a{
+margin-left:25px;
+text-decoration:none;
+color:white;
+transition:.3s;
+}
+
+nav a:hover{
+color:#00e5ff;
+}
+
+.hero{
+height:100vh;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:0 8%;
+background:
+linear-gradient(
+135deg,
+#0f172a,
+#1e293b
+);
+}
+
+.left{
+width:50%;
+animation:fadeIn 1.5s;
+}
+
+.left h1{
+font-size:60px;
+line-height:1.2;
+}
+
+.left h1 span{
+color:#00e5ff;
+}
+
+.left p{
+margin:25px 0;
+color:#cbd5e1;
+line-height:1.8;
+}
+
+.btn{
+display:inline-block;
+text-decoration:none;
+padding:15px 35px;
+border-radius:30px;
+background:rgba(0,229,255,0.15);
+backdrop-filter:blur(10px);
+border:1px solid rgba(0,229,255,0.4);
+color:#00e5ff;
+font-weight:bold;
+font-size:16px;
+cursor:pointer;
+transition:0.4s;
+position:relative;
+overflow:hidden;
+box-shadow:0 0 25px rgba(0,229,255,0.2);
+}
+
+/* hover effect like login page */
+.btn:hover{
+transform:translateY(-6px);
+box-shadow:0 0 40px rgba(0,229,255,0.6);
+background:rgba(0,229,255,0.25);
+}
+
+/* shine animation */
+.btn::before{
+content:"";
+position:absolute;
+top:0;
+left:-100%;
+width:100%;
+height:100%;
+background:linear-gradient(
+120deg,
+transparent,
+rgba(255,255,255,0.3),
+transparent
+);
+transition:0.6s;
+}
+
+.btn:hover::before{
+left:100%;
+}
+.right{
+width:45%;
+display:flex;
+justify-content:center;
+animation:float 4s infinite;
+}
+
+.circle{
+height:400px;
+width:400px;
+background:
+linear-gradient(
+#00e5ff,
+#4f46e5
+);
+border-radius:50%;
+display:flex;
+justify-content:center;
+align-items:center;
+font-size:150px;
+box-shadow:
+0 0 50px #00e5ff;
+}
+
+.features{
+padding:100px 8%;
+text-align:center;
+}
+
+.title{
+font-size:40px;
+margin-bottom:60px;
+}
+
+.cards{
+display:grid;
+grid-template-columns:
+repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+}
+
+.card{
+background:#1e293b;
+padding:40px;
+border-radius:20px;
+transition:.5s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+box-shadow:
+0 0 30px rgba(0,229,255,.3);
+}
+
+.card h3{
+margin:20px 0;
+color:#00e5ff;
+}
+
+footer{
+padding:30px;
+text-align:center;
+background:#020617;
+color:#94a3b8;
+}
+
+@keyframes float{
+
+50%{
+transform:translateY(-20px);
+}
+
+}
+
+@keyframes fadeIn{
+
+from{
+opacity:0;
+transform:translateY(50px);
+}
+
+to{
+opacity:1;
+transform:translateY(0);
+}
+
+}
+
+@media(max-width:900px){
+
+.hero{
+flex-direction:column;
+text-align:center;
+padding-top:150px;
+}
+
+.left,.right{
+width:100%;
+}
+
+.left h1{
+font-size:40px;
+}
+
+.circle{
+width:250px;
+height:250px;
+font-size:90px;
+margin-top:40px;
+}
+.btn{
+display:inline-block;
+text-decoration:none;
+padding:15px 35px;
+border-radius:30px;
+background:#00e5ff;
+color:#0f172a;
+font-weight:bold;
+font-size:16px;
+cursor:pointer;
+transition:0.4s;
+position:relative;
+overflow:hidden;
+box-shadow:0 0 20px rgba(0,229,255,0.4);
+}
+
+/* hover animation */
+.btn:hover{
+transform:translateY(-6px);
+box-shadow:0 0 35px #00e5ff;
+}
+
+/* shine effect like index.html */
+.btn::before{
+content:"";
+position:absolute;
+top:0;
+left:-100%;
+width:100%;
+height:100%;
+background:linear-gradient(
+120deg,
+transparent,
+rgba(255,255,255,0.4),
+transparent
+);
+transition:0.6s;
+}
+
+.btn:hover::before{
+left:100%;
+}
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+Tora<span>Safe</span>
+</div>
+
+<nav>
+<nav>
+<a href="index.html">Home</a>
+<a href="login.html">Login</a>
+<a href="register.html">Register</a>
+<!-- <a href="pages/dashboard.html">Dashboard</a>
+<a href="pages/vote.html">Vote</a> -->
+</nav>
+</nav>
+
+</header>
+
+
+<section class="hero">
+
+<div class="left">
+
+<h1>
+Secure Digital <span>Voting</span>
+For Everyone
+</h1>
+
+<p>
+Tora Safe provides trusted, secure, and transparent voting technology with modern protection systems.
+</p>
+
+<a href="login.html" class="btn">
+Get Started
+</a>
+
+</div>
+
+<div class="right">
+
+<div class="circle">
+🗳️
+</div>
+
+</div>
+
+</section>
+
+
+<section class="features">
+
+<h2 class="title">
+Why Choose Tora Safe?
+</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Secure Voting</h3>
+<p>
+Advanced protection keeps every vote safe.
+</p>
+</div>
+
+<div class="card">
+<h3>One Vote Policy</h3>
+<p>
+Prevent duplicate voting automatically.
+</p>
+</div>
+
+<div class="card">
+<h3>Live Results</h3>
+<p>
+Track voting statistics instantly.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+© 2026 Tora Safe Voting System
+
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tora Safe Dashboard</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#0f172a,#1e293b);
+color:white;
+min-height:100vh;
+overflow-x:hidden;
+}
+
+header{
+padding:20px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:rgba(255,255,255,.05);
+backdrop-filter:blur(12px);
+position:sticky;
+top:0;
+}
+
+.logo{
+font-size:30px;
+font-weight:700;
+color:#00e5ff;
+}
+
+.logo span{
+color:white;
+}
+
+nav a{
+margin-left:25px;
+text-decoration:none;
+color:white;
+transition:.3s;
+}
+
+nav a:hover{
+color:#00e5ff;
+}
+
+.hero{
+padding:70px 8%;
+text-align:center;
+animation:fadeIn 1s;
+}
+
+.hero h1{
+font-size:50px;
+}
+
+.hero span{
+color:#00e5ff;
+}
+
+.hero p{
+margin-top:15px;
+color:#cbd5e1;
+}
+
+.stats{
+padding:30px 8%;
+display:grid;
+grid-template-columns:
+repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+}
+
+.card{
+background:#1e293b;
+padding:35px;
+border-radius:20px;
+text-align:center;
+transition:.5s;
+animation:slideUp 1s;
+position:relative;
+overflow:hidden;
+}
+
+.card::before{
+content:"";
+position:absolute;
+width:120px;
+height:120px;
+background:rgba(0,229,255,.1);
+border-radius:50%;
+top:-30px;
+right:-30px;
+}
+
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 0 30px rgba(0,229,255,.4);
+}
+
+.card h2{
+font-size:35px;
+color:#00e5ff;
+margin-bottom:10px;
+}
+
+.actions{
+padding:50px 8%;
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+}
+
+.btn{
+display:inline-block;
+padding:15px 35px;
+border-radius:30px;
+background:#00e5ff;
+color:#0f172a;
+font-weight:bold;
+font-size:16px;
+text-decoration:none;
+cursor:pointer;
+transition:0.4s;
+position:relative;
+overflow:hidden;
+box-shadow:0 0 20px rgba(0,229,255,0.4);
+border:none;
+}
+
+/* hover effect (lift + glow) */
+.btn:hover{
+transform:translateY(-6px);
+box-shadow:0 0 35px #00e5ff;
+}
+
+/* shine animation like index.html */
+.btn::before{
+content:"";
+position:absolute;
+top:0;
+left:-100%;
+width:100%;
+height:100%;
+background:linear-gradient(
+120deg,
+transparent,
+rgba(255,255,255,0.4),
+transparent
+);
+transition:0.6s;
+}
+
+.btn:hover::before{
+left:100%;
+}
+
+.secondary{
+background:transparent;
+border:2px solid #00e5ff;
+color:#00e5ff;
+}
+
+.secondary:hover{
+background:#00e5ff;
+color:black;
+}
+
+footer{
+text-align:center;
+padding:30px;
+margin-top:50px;
+color:#94a3b8;
+}
+
+@keyframes fadeIn{
+
+from{
+opacity:0;
+transform:translateY(50px);
+}
+
+to{
+opacity:1;
+transform:translateY(0);
+}
+
+}
+
+@keyframes slideUp{
+
+from{
+opacity:0;
+transform:translateY(80px);
+}
+
+to{
+opacity:1;
+transform:translateY(0);
+}
+
+}
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:35px;
+}
+
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+Tora<span>Safe</span>
+</div>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="vote.html">Vote</a>
+<!-- <a href="admin.html">Admin</a> -->
+</nav>
+
+</header>
+
+<section class="hero">
+
+<h1>Welcome to <span>Dashboard</span></h1>
+
+<p>
+Manage your secure voting experience with Tora Safe
+</p>
+
+</section>
+
+<section class="stats">
+
+<div class="card">
+<h2>1</h2>
+<p>Your Votes</p>
+</div>
+
+<div class="card">
+<h2>4</h2>
+<p>Available Candidates</p>
+</div>
+
+<div class="card">
+<h2>Active</h2>
+<p>Election Status</p>
+</div>
+
+</section>
+
+<section class="actions">
+
+
+<section class="actions">
+
+<a href="vote.html" class="btn">
+Go Vote
+</a>
+
+<!-- <a href="results.html" class="btn secondary">
+View Results -->
+<!-- </a> -->
+
+</section>
+
+</section>
+
+<footer>
+
+© 2026 Tora Safe Voting System
+
+</footer>
+
+</body>
+</html>
